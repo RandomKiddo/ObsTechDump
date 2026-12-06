@@ -1,0 +1,32 @@
+{
+    "vega": {
+        "neon_cal": [
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_205720_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_210116_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_210508_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_211116_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_211535_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_212555_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_212951_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_213356_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_213718_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_214521_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_214918_1sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/neon_cal/cal_Preview_20261022_215350_1sec_Bin2_-4.9C_gain0.fit"
+        ],
+        "sci": [
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_205950_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_210336_60sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_211015_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_211346_60sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_211757_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_212822_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_213152_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_213552_60sec_Bin2_-4.9C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_214356_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_214706_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_215130_60sec_Bin2_-5.3C_gain0.fit",
+            "/Users/nghugs/Documents/Florida School/Obs Tech/Labs/Spectroscopy/Lab5/Vega_Cal/sci/cal_Preview_20261022_215539_60sec_Bin2_-5.3C_gain0.fit"
+        ]
+    }
+}
